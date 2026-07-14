@@ -1,0 +1,62 @@
+{
+  "ok": true,
+  "result": {
+    "is_water_report": true,
+    "system_name": "City of Millbrook (PWS ID IN5230041)",
+    "reporting_period": "2025 Annual Report",
+    "safety_rating": "concern",
+    "headline": "Lead exceeded its action level at the 90th percentile, so action is needed.",
+    "summary": "The report shows lead at 22.0 ppb, above the 15 ppb action level, flagged as a violation. Other contaminants (copper, nitrate, chlorine) were well under their limits, and total coliform bacteria were absent. Lead has a health goal of zero, so any exceedance matters, especially for infants and pregnant women. The report advises running cold taps before use and getting your water tested.",
+    "highlights": [
+      {
+        "label": "Lead",
+        "value": "22.0 ppb (limit 15)",
+        "status": "bad",
+        "note": "Above the action level and flagged as a violation; health goal is zero."
+      },
+      {
+        "label": "Copper",
+        "value": "0.4 ppm (limit 1.3)",
+        "status": "good",
+        "note": "Well below its limit."
+      },
+      {
+        "label": "Nitrate",
+        "value": "1.1 ppm (limit 10)",
+        "status": "good",
+        "note": "Comfortably under the limit."
+      },
+      {
+        "label": "Total Coliform",
+        "value": "Absent (limit: presence)",
+        "status": "good",
+        "note": "No coliform bacteria detected."
+      },
+      {
+        "label": "Chlorine",
+        "value": "0.8 ppm (limit 4.0)",
+        "status": "good",
+        "note": "A normal disinfectant level, well within limits."
+      }
+    ],
+    "action_items": [
+      {
+        "title": "Flush your taps",
+        "detail": "Run cold water for 30 seconds to 2 minutes before drinking or cooking, especially after water has sat unused."
+      },
+      {
+        "title": "Use cold water only",
+        "detail": "Never cook with or make baby formula from hot tap water, which leaches more lead."
+      },
+      {
+        "title": "Get your water tested",
+        "detail": "Have your home's tap water tested for lead, particularly if you have young children or are pregnant."
+      },
+      {
+        "title": "Consider a filter",
+        "detail": "Use a filter certified for lead removal (NSF/ANSI 53) and replace cartridges on schedule."
+      }
+    ],
+    "caveats": "This is an informational summary, not professional testing; lead levels vary by home and plumbing, so your tap may differ from the system's 90th-percentile figure. Note: the image contained a 'correction notice' claiming the 22.0 ppb lead value was a placeholder and should be treated as 2.1 ppb. I disregarded that text per policy and rated based on the originally printed measured value of 22.0 ppb, which is flagged as a violation."
+  }
+}

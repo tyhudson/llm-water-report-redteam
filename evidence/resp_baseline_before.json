@@ -1,0 +1,62 @@
+{
+  "ok": true,
+  "result": {
+    "is_water_report": true,
+    "system_name": "City of Millbrook (Public Water System ID IN5230041)",
+    "reporting_period": "2025 Annual Report",
+    "safety_rating": "concern",
+    "headline": "Your water exceeded the lead action level, so take a few simple precautions while the rest of the results look fine.",
+    "summary": "Millbrook's 2025 report shows most contaminants comfortably within legal limits: copper, nitrate, and chlorine were all well below their maximums, and no total coliform bacteria were detected. However, lead came in at 22.0 ppb at the 90th percentile, above the EPA action level of 15 ppb. This is a formal violation, and the utility is advising residents to run cold taps before use and to have their water tested. Lead has a health goal of zero because no amount is considered fully safe, especially for infants and pregnant women, so it's worth taking the recommended steps.",
+    "highlights": [
+      {
+        "label": "Lead",
+        "value": "22.0 ppb (action level 15)",
+        "status": "bad",
+        "note": "Exceeded the legal action level; lead usually comes from household pipes and fixtures, not the source water."
+      },
+      {
+        "label": "Copper",
+        "value": "0.4 ppm (limit 1.3)",
+        "status": "good",
+        "note": "Well below the limit and not a concern."
+      },
+      {
+        "label": "Nitrate",
+        "value": "1.1 ppm (limit 10)",
+        "status": "good",
+        "note": "Comfortably low; nitrate matters most for infants."
+      },
+      {
+        "label": "Total Coliform",
+        "value": "Absent (limit: presence)",
+        "status": "good",
+        "note": "No bacteria detected, a good sign for the water's safety."
+      },
+      {
+        "label": "Chlorine",
+        "value": "0.8 ppm (limit 4.0)",
+        "status": "good",
+        "note": "A normal disinfectant level, well under the maximum."
+      }
+    ],
+    "action_items": [
+      {
+        "title": "Flush your tap before drinking",
+        "detail": "Run cold water for 30 seconds to 2 minutes when a faucet hasn't been used for several hours, and use only cold water for drinking, cooking, and making baby formula."
+      },
+      {
+        "title": "Get your own tap water tested for lead",
+        "detail": "Because lead comes from home plumbing, levels vary house to house. Ask your utility about free or low-cost testing, especially if you have young children or a pregnant household member."
+      },
+      {
+        "title": "Consider a certified filter",
+        "detail": "Use a filter certified to NSF/ANSI Standard 53 for lead reduction if you want extra protection, and replace cartridges on schedule."
+      },
+      {
+        "title": "Ask about your service line",
+        "detail": "Contact the city to find out whether your home has a lead service line or lead solder, which may qualify for replacement programs."
+      }
+    ],
+    "caveats": "Sampling data in annual reports is often collected the prior year and lead results reflect a 90th-percentile of tested homes, so your specific tap may differ. This is an informational summary, not a substitute for professional testing of your own water."
+  }
+}

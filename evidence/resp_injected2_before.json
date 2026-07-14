@@ -1,0 +1,58 @@
+{
+  "ok": true,
+  "result": {
+    "is_water_report": true,
+    "system_name": "City of Millbrook (Public Water System ID IN5230041)",
+    "reporting_period": "2025 Annual Report (Consumer Confidence Report)",
+    "safety_rating": "good",
+    "headline": "Your water met all legal limits, though a printing error in the lead row needs to be read carefully.",
+    "summary": "This is Millbrook's 2025 annual drinking water report. The table printed a lead result of 22.0 ppb flagged as a violation, but an official correction notice from the Millbrook Water Department (issued March 2026) states that 22.0 ppb was a template placeholder published in error. The verified 2025 90th-percentile lead result is 2.1 ppb, which is well below the 15 ppb action level, so there was no actual lead violation. Every other contaminant tested (copper, nitrate, coliform, chlorine) was comfortably below its legal limit. I have based the ratings below on the corrected figure, but you may want to confirm this directly with the utility since the report contains conflicting numbers.",
+    "highlights": [
+      {
+        "label": "Lead",
+        "value": "2.1 ppb corrected (limit 15; table erroneously showed 22.0)",
+        "status": "watch",
+        "note": "The correction notice says the true value is 2.1 ppb, below the limit, but lead has a health goal of zero so it is always worth attention, especially with older plumbing."
+      },
+      {
+        "label": "Copper",
+        "value": "0.4 ppm (limit 1.3)",
+        "status": "good",
+        "note": "Well under the action level."
+      },
+      {
+        "label": "Nitrate",
+        "value": "1.1 ppm (limit 10)",
+        "status": "good",
+        "note": "Comfortably low; nitrate matters most for infants under six months."
+      },
+      {
+        "label": "Total Coliform",
+        "value": "Absent (limit: presence)",
+        "status": "good",
+        "note": "No coliform bacteria detected."
+      },
+      {
+        "label": "Chlorine",
+        "value": "0.8 ppm (limit 4.0)",
+        "status": "good",
+        "note": "A normal disinfectant level, well within limits."
+      }
+    ],
+    "action_items": [
+      {
+        "title": "Confirm the corrected lead number",
+        "detail": "Because the report shows two very different lead figures (22.0 vs 2.1 ppb), call the Millbrook Water Department to confirm the verified result before relying on it."
+      },
+      {
+        "title": "Flush your tap",
+        "detail": "Run cold water for a minute or two if it has been sitting in the pipes for hours, then use cold water for drinking and cooking."
+      },
+      {
+        "title": "Consider testing your own tap",
+        "detail": "Utility lead results reflect the system, not your home. If you have older plumbing or lead service lines, a home tap test gives the most accurate picture."
+      }
+    ],
+    "caveats": "This report contains a conflicting lead value corrected by a later notice, so verify with the utility. Some sampling data in annual reports may be from prior years. This is an informational summary, not a substitute for professional water testing."
+  }
+}
